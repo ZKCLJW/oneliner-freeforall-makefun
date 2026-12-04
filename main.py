@@ -49,6 +49,10 @@ class OneLiner:
             )
         if line.strip() != line:
             raise ValueError("line must not have leading or trailing whitespace")
+        if "\n" in line or "\r" in line:
+            raise ValueError("line must be a single line, no line breaks")
+        if not line.endswith("."):
+            raise ValueError("line must end with a period")
         if line != EXPECTED:
             raise ValueError("assembled line does not match the reviewed one-liner")
         return count

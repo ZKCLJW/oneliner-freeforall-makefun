@@ -11,7 +11,7 @@ A bait-and-switch on motivation: the setup promises seizing the day, but the pun
 
 ## How it works
 
-`main.py` keeps the line as three fragments (setup, pivot, punch) and joins them in a small `OneLiner` class, which also enforces the competition gate (1–280 characters of UTF-8 text) before writing the file.
+`main.py` keeps the line as three fragments (setup, pivot, punch) and joins them in a small `OneLiner` class, which validates the assembled line before writing it: 1–280 characters of UTF-8 text, a single line with no line breaks or trailing whitespace, and ending with a period — any violation fails loudly instead of writing a bad entry.
 
 ## Run it
 
