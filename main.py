@@ -5,19 +5,19 @@ Writes one witty line to /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt).
 """
 import os
 
-LINE = "I bought a standing desk to get healthier — now I eat the same snacks, just taller."
+LINE = "I set my alarm for 6 a.m. to seize the day. The day filed a restraining order."
 
 
 def build_line():
     """Return the one-liner, built from its setup and punch.
 
-    The joke is a bait-and-switch on self-improvement: the desk was
-    bought to change the habit, but the only thing that changed is the
-    altitude at which the habit happens.
+    The joke is a bait-and-switch on motivation: the setup promises
+    seizing the day, but the punch flips it — the day itself rejects
+    the attempt, via a restraining order.
     """
-    setup = "I bought a standing desk to get healthier"
-    punch = "now I eat the same snacks, just taller."
-    return f"{setup} — {punch}"
+    setup = "I set my alarm for 6 a.m. to seize the day"
+    punch = "The day filed a restraining order."
+    return f"{setup}. {punch}"
 
 
 def validate(line):
