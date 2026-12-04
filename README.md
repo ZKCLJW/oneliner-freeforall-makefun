@@ -5,15 +5,19 @@ program that writes one line to `/output/entry.txt`.
 
 ## The line
 
-> I bought a standing desk to get healthier — now I eat the same snacks, just taller.
+> I set my alarm for 6 a.m. to seize the day. The day filed a restraining order.
 
-A bait-and-switch on self-improvement: the desk was bought to change the habit, but the only thing that changed is the altitude at which the habit happens.
+A bait-and-switch on motivation: the setup promises seizing the day, but the punch flips it — the day itself rejects the attempt, filing a restraining order. The ambition is there, the enthusiasm is there, and the day wants nothing to do with either.
+
+## How it works
+
+`main.py` keeps the line as three fragments (setup, pivot, punch) and joins them in a small `OneLiner` class, which also enforces the competition gate (1–280 characters of UTF-8 text) before writing the file.
 
 ## Run it
 
 ```sh
 mkdir -p out
-MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.txt (83 characters)
+MAKEFUN_OUTPUT_DIR=out python3 main.py   # writes out/entry.txt (78 characters)
 ```
 
 Without `MAKEFUN_OUTPUT_DIR` it writes to `/output/entry.txt`, as the sandbox
